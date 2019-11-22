@@ -18,8 +18,9 @@ And locate the [Papyrus] section. Next you need to set bLoadDebugInformation, bE
 `bLoadDebugInformation=1`
 
 ## 1.b. Enable LAM Logging
-As stated above there is a separate step to enabling logging for this mod specifically (otherwise certain portions would generate large amounts of log spam, creating large files and interfering with debugging other mods). However, it is much simpler. Once in game open the console by pressing the tilde key (`/~ on American Keyboards) and entering:\
-`Set LAM_TraceLogging to 1`\ and press enter. Done!
+As stated above there is a separate step to enabling logging for this mod specifically (otherwise certain portions would generate large amounts of log spam, creating large files and interfering with debugging other mods). However, it is much simpler. Once in game open the console by pressing the tilde key (\`/~ on American Keyboards) and entering:\
+`Set LAM_TraceLogging to 1`\
+ and press enter. Done!
 
 # 2 Reproduce the Issue
 This is a very important step, be sure the issue can be reliably redone, especially now with logging enabled, so that you can provide more information about the cause/circumstances and give us an idea of what to look for in the logs.
