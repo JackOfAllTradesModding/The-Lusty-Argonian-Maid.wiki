@@ -1,5 +1,5 @@
 # Step 1: Prerequisites
-There are several requirements to run this mod properly but the first is a _legal_ copy of TES V: Skyrim. Either edition is supported as of version 0.7.0, however Skyrim VR is not, but I hope it can be in the future. 
+There are several requirements to run this mod properly but the first is a _legal_ copy of TES V: Skyrim. Either edition is supported as of version 0.7.0; however Skyrim VR is not, but I hope it can be in the future. 
 
 ## Required Mods:
 1. SKSE - is required to run several of the more complex functions of the mod and it _will not_ function without it. It can be downloaded from [here](https://skse.silverlock.org/) You want Either the Current Classic Build or Current SE Build, depending on the version of Skyrim you are running.
